@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+cupcam/database/*.sqlite
+cupcam/database/*.sqlite-*
+cupcam/assets/session_*_engagement.png
